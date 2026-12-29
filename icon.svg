@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4D6BFE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Software Factory">
+  <path d="M2.5 20h19"/>
+  <path d="M4 20V10l4.5 2.5V10L13 12.5V7h5v13"/>
+  <path d="M15.5 7V4.5h2.5V7"/>
+  <circle cx="7.5" cy="16" r="0.9" fill="#4D6BFE" stroke="none"/>
+  <circle cx="11" cy="16" r="0.9" fill="#4D6BFE" stroke="none"/>
+  <circle cx="14.5" cy="16" r="0.9" fill="#4D6BFE" stroke="none"/>
+</svg>

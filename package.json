@@ -1,0 +1,105 @@
+{
+  "name": "dsh-agentic-software-factory",
+  "version": "0.1.0",
+  "description": "A DeepSeek Harness plugin that adds a native Software Factory workspace tab.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alfphy/dsh-agentic-software-factory.git"
+  },
+  "homepage": "https://github.com/alfphy/dsh-agentic-software-factory#readme",
+  "bugs": {
+    "url": "https://github.com/alfphy/dsh-agentic-software-factory/issues"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "icon": "icon.svg",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./planner-role": {
+      "types": "./lib/types/host/planner-role.d.ts",
+      "default": "./lib/planner-role.js"
+    },
+    "./role-boundary": {
+      "types": "./lib/types/host/role-boundary.d.ts",
+      "default": "./lib/role-boundary.js"
+    },
+    "./client": {
+      "types": "./lib/types/client.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check": "node scripts/check.mjs",
+    "lint": "oxlint",
+    "test": "node --test",
+    "verify": "npm run typecheck && npm run lint && npm run build && npm run check && npm test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.3.0",
+    "@deepseek-ai/dsh-agent": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-agent-default-model": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-agent-preset-registry": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-attachment": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-locale": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-layout": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-sidebar": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-credentials": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-host-webserver": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-session": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-storage-domain": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-subagent": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-subprocess": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-tools": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-workspace": "0.4.0-rc.1",
+    "@deepseek-ai/schemastery": "3.21.0",
+    "@oxlint/plugins": "1.99.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "oxlint": "1.99.0",
+    "react": "^19.3.1",
+    "tsdown": "~0.22.14",
+    "typescript": "~6.0.3"
+  },
+  "dependencies": {
+    "zod": "4.6.6"
+  }
+}

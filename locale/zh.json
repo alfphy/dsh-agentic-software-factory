@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Software Factory",
+    "description": "在 DeepSeek Harness 中增加 Software Factory 标签页：工作项保存在浏览器本地，Light/Full 运行由宿主拥有，在隔离的 git worktree 中执行、验证、评审与恢复。",
+    "detail": "docs/DETAIL.md"
+  }
+}

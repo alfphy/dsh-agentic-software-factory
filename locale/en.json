@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Software Factory",
+    "description": "Adds a native Software Factory tab with browser-local Work Items and host-owned Light/Full runs that execute in isolated git worktrees, verify, review, and recover on a DSH workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}
