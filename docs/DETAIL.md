@@ -1108,12 +1108,17 @@ through a filesystem port; it is not a remote execution path.
 
 ## Install (not performed by this repository)
 
-The package is published to npm as `dsh-agentic-software-factory`:
+The npm package is not published yet. From a local checkout:
+
+```sh
+dsh plugin --profile web add /absolute/path/to/dsh-agentic-software-factory
+```
+
+Or use the Web GUI **Plugins → Add plugin** flow and enter the absolute path.
+When published, the package name is `dsh-agentic-software-factory`:
 
 ```sh
 dsh plugin --profile web add dsh-agentic-software-factory
 ```
 
-Or use the Web GUI **Plugins → Add plugin** flow and enter the package name.
-For local development, pass the absolute path of this checkout instead. The
-prebuilt `lib/` ships with the package, so installation runs no build.
+The prebuilt `lib/` ships with the package, so installation runs no build.

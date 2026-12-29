@@ -856,11 +856,17 @@ Cordis 4.3.0），使用 zod 4.6.6（运行中 DSH 安装的版本，内联进�
 
 ## 安装（本仓库不代为执行）
 
-包已发布到 npm，包名为 `dsh-agentic-software-factory`：
+npm 包尚未发布。从本地检出安装：
+
+```sh
+dsh plugin --profile web add /absolute/path/to/dsh-agentic-software-factory
+```
+
+也可以在 Web 图形界面中使用 **Plugins → Add plugin**，输入绝对路径。发布后
+包名为 `dsh-agentic-software-factory`：
 
 ```sh
 dsh plugin --profile web add dsh-agentic-software-factory
 ```
 
-也可以在 Web 图形界面中使用 **Plugins → Add plugin**，输入包名。本地开发时
-改为传入本仓库的绝对路径即可。预构建的 `lib/` 随包发布，安装时无需构建。
+预构建的 `lib/` 随包发布，安装时无需构建。
