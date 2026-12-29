@@ -1298,4 +1298,4 @@ reference for DeepSeek Harness plugin authoring.
 
 ## License
 
-TBD
+[MIT](./LICENSE) © 2026 alfphy

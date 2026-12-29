@@ -1,6 +1,7 @@
 {
   "name": "dsh-agentic-software-factory",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "A DeepSeek Harness plugin that adds a native Software Factory workspace tab.",
   "repository": {
     "type": "git",
